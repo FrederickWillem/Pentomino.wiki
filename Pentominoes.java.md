@@ -1,5 +1,5 @@
 # Pentominoes: An Enumeration List
-By far the hardest thing for people new to programmers, as we have not had these in class (the way we create them here, that is). The program can work without this method, but is a lot more finnicky and not user-friendly.
+By far the hardest thing for people new to programming, as we have not had these in class (the way we create them here, that is). The program can work without this method, but is a lot more finnicky and not user-friendly.
 ## The concept of an enum
 When a program works with constant values, it is useful to create a list of these constants. In our case, we only work with 12 different pentominoes; no more, no less. We want to make sure that the user does not start creating his own Pentomino-shapes (they can, but there is no use), but rather makes use of the already created 12 pentominoes. We can do this by creating an enumeration list. These contain constant values which can not be altered in any way during runtime. In essence, instead of typing new Pentomino(new int[][]{{0, 0, 1}, {0, 1, 1}, {0, 1, 1}}, we can type Pentominoes.P.getPentomino().
 ## So how does it work???
