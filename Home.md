@@ -1,0 +1,1 @@
+There are several pages to this wiki: One for each .java file, currently. We will keep adding to this as the project advances. If you need any assistance with understanding the code or our goals, look on here.
