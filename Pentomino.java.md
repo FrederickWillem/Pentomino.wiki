@@ -2,7 +2,7 @@
 Java is an object-based programming language. This does not mean physical objects, but rather the concept of it. Pentomino is such an object in our program. Just like a cube requires a width, height and length as its characteristics, a Pentomino requires an array of int-arrays (int[][]), in order to create a field in which the 2D shape of the pentomino can be displayed. 
 
 ## Basic info
-At the top you'll see 3 variables: int[][] shape, Color color and int id. This int[][] shape is the 2D representation of the pentomino. Color and ID currently have no use; Color can be used to display the pentominoes in a GUI and ID is a remnant from my old code. Do not pay any attention to these as of yet.
+At the top you'll see a variable: int[][] shape. This is the 2D representation of the pentomino.
 
 ## Pentomino(int[][] shape)
 In the constructor, you'll see that a Pentomino (for now) only asks for one thing: int[][] shape. We then set the shape of the pentomino (this.shape) to be the same as the shape we put in. Example: a pentomino with an input shape of {{0, 0, 1}, {0, 1, 1}, {0, 1, 1}} will create a shape that looks like a "P".
