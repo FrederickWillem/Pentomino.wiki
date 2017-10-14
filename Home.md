@@ -1,1 +1,2 @@
 There are several pages to this wiki: One for each .java file, currently. We will keep adding to this as the project advances. If you need any assistance with understanding the code or our goals, look on here.
+Note: this wiki is outdated an will not be updated. If you wish to use any code from this GitHub repository, you may do so. A small reference to this account would be appreciated.
